@@ -11,7 +11,8 @@
 
 3. ライブ大会に参加するを選択して自分のライブ大会に参加して、そのままメニューを閉じます。  
 メニューは、VSにカーソルが合った状態で閉じてください。  
-![](https://i.imgur.com/O6Obq3b.jpg)
+![](https://i.imgur.com/FasmNGA.jpg)
+![](https://i.imgur.com/484Hsfi.jpg)
 
 4. ポケモンセンターのボックスの前に立った状態で、自動化装置のボタンを **18回** 押します。
 ![](https://i.imgur.com/ejwIrYz.jpg)
