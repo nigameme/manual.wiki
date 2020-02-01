@@ -28,7 +28,7 @@
 4. [マジカル交換・回数指定](https://github.com/nigameme/manual/wiki/マジカル交換)
 5. [日付変更・回数指定](https://github.com/nigameme/manual/wiki/日付変更)
 6. [乱数消費・回数指定](https://github.com/nigameme/manual/wiki/乱数消費)
-7. A連打
+7. [A連打](https://github.com/nigameme/manual/wiki/A連打)
 8. [レイド・捕獲あり](https://github.com/nigameme/manual/wiki/レイド・捕獲あり)
 9. [レイド・捕獲なし](https://github.com/nigameme/manual/wiki/レイド・捕獲なし)
 10. [バトルタワー](https://github.com/nigameme/manual/wiki/バトルタワー)
