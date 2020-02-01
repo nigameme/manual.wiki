@@ -22,6 +22,7 @@
 
 ## 自動化機能
 * [初期設定](https://github.com/nigameme/manual/wiki/%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)
+* [[ランクマバグ]]
 1. [卵受取＆孵化・回数指定](https://github.com/nigameme/manual/wiki/%E5%8D%B5%E5%8F%97%E5%8F%96%EF%BC%86%E5%AD%B5%E5%8C%96)
 2. [ボックス逃がし・回数指定](https://github.com/nigameme/manual/wiki/%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E9%80%83%E3%81%8C%E3%81%97)
 3. [孵化のみ・回数指定](https://github.com/nigameme/manual/wiki/%E5%8D%B5%E5%AD%B5%E5%8C%96)
