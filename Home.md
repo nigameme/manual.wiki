@@ -1,5 +1,5 @@
 ## 各部名称
-![](https://i.imgur.com/R8bCAKy.jpg)
+![](https://i.imgur.com/J6wa1Xe.jpg)
 - **ボタン**<br>
 機能の選択、ループ回数の指定を行います。<br>
 長押しすると、装置がリセットされます。
