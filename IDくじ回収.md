@@ -10,7 +10,7 @@
 ![](https://i.imgur.com/1JjOaNh.jpg)
 
 3. **ライブ大会に参加する**で自分のライブ大会に参加して、そのままメニューを閉じます。  
-メニューは、VSにカーソルが合った状態で閉じてください。  
+メニューは、VSにカーソルを合わせます。
 ![](https://i.imgur.com/FasmNGA.jpg)
 ![](https://i.imgur.com/484Hsfi.jpg)
 
