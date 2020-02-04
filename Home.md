@@ -1,4 +1,4 @@
-* [`マニュアル.pdf`](https://github.com/nigameme/manual/raw/master/Manual.pdf)
+* [マニュアル.pdf](https://github.com/nigameme/manual/raw/master/Manual.pdf)
 
 ## 各部名称
 ![](https://i.imgur.com/O4Wsafn.jpg)
