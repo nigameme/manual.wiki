@@ -1,4 +1,4 @@
-[PDFファイルはこちらから](https://github.com/nigameme/manual/raw/master/Manual.pdf)  
+[PDFファイルはこちらから](https://github.com/nigameme/manual/raw/master/Manual.pdf)    
 [[ボタンが外れてしまった場合]]
 
 ## 各部名称
