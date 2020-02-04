@@ -1,4 +1,4 @@
-[PDFファイルをDL](https://github.com/nigameme/manual/raw/master/Manual.pdf)
+[PDFファイル](https://github.com/nigameme/manual/raw/master/Manual.pdf)
 
 [[ボタンが外れてしまった場合]]
 
