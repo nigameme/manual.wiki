@@ -1,4 +1,3 @@
-* [PDFをダウンロード](https://github.com/nigameme/manual/raw/master/Manual.pdf)
 
 ## 各部名称
 ![](https://i.imgur.com/O4Wsafn.jpg)
@@ -57,3 +56,5 @@
 17. [[ワット回収]]
 18. [[IDくじ回収]]
 19. [[卵受取]]
+
+* [PDFをダウンロード](https://github.com/nigameme/manual/raw/master/Manual.pdf)
